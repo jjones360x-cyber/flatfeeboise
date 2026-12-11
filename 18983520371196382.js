@@ -3,7 +3,7 @@ $(document).ready(function() {
 	  
 		var salesPrice_number = 600000;
 		var agentCommissionAmount_number = salesPrice_number * 0.03;
-		var flatFee_number = 3777;
+		var flatFee_number = 4777;
 		var savings_number = agentCommissionAmount_number - flatFee_number;
 
 		$( "#salesPriceSlider" ).slider({
